@@ -16,9 +16,9 @@
 <meta property="og:video:width" content="1920">
 <meta property="og:video:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="icon" href="logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
 <style>
   :root{--bg:#F8F8F5;--t1:#1E1B2E;--t2:#5B5670;--accent:#6945FF;--lime:#ADFF61;--card:#FDFDFB;--line:#E2DFEE}
   @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#191233;--t1:#F8F8F5;--t2:#B9B3D6;--accent:#9C85FF;--card:#221A44;--line:#352B60}}
@@ -29,6 +29,9 @@
   header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:36px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--t1);text-decoration:none}
   .brand img{width:32px;height:32px}
+  h1,.brand{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
+  .hl{color:var(--accent)}
+  .brand img{width:36px;height:36px}
   h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.03em;margin:0 0 10px}
   p.sub{color:var(--t2);font-size:18px;margin:0 0 28px;max-width:640px}
   .player{border-radius:18px;overflow:hidden;background:#0A0A0F;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(105,69,255,.22)}
@@ -43,9 +46,9 @@
 <body>
 <main>
   <header>
-    <a class="brand" href="https://annabolle.github.io/starship/"><img src="logo.png" alt="">Starship</a>
+    <a class="brand" href="https://annabolle.github.io/starship/"><img src="logo.svg" alt="">Starship</a>
   </header>
-  <h1>Great hires are already in your orbit.</h1>
+  <h1>Your next perfect hire is already in <span class="hl">your orbit.</span></h1>
   <p class="sub">83 seconds: Lobo hires a marketing working student from our ESCP class network. Starship finds Clara, and Dennis, who knows her best, makes the intro.</p>
   <div class="player">
     <video controls playsinline preload="metadata" poster="poster.jpg">
